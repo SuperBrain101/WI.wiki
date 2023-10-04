@@ -2,7 +2,7 @@
 ## Meetings Every Wednesday @ 7pm
 ***
 ### Deliverables & Dates
-## By the of the project duration (23 Sep - 5 Dec), each team should provide:
+## By the of the project duration (23 Sep - _5 Dec_), each team should provide:
 
 * Requirements Traceability Matrix (Due 25 Oct)
 
