@@ -21,9 +21,38 @@
 
 # Sprints
 * Sprint 1 (DUE OCT 4th)
-> ### To be submitted:
-> * Peer Eval
-> * ReadME file
+> ### To Be Submitted:
+> * **Peer Eval**
+> * **ReadME file**
 ### TO DO AFTER Sprint 1:
-* Setting up and familiarizing with the collaboration tools, defining the scope for each lab, and initial code and documentation for the Selenium Lab
+* **Setting up and familiarizing with the collaboration tools, defining the scope for each lab, and initial code and documentation for the Selenium Lab**
 
+***
+* Sprint 2 (Oct 5th - **OCT 25th**)
+> ### To Be Submitted
+> * **Peer Eval**
+> *  **Requirements Tracability Matrix** (Using Given SRS, HLD, LLD, and Test Plan)
+> * Schedule 2st Status Review with Instructor on Teams (19 - 25 Oct) (Quorum required)
+> * readme.md modified as needed GitHub
+### TO Do After/During Sprint 2:
+* **Completing the Selenium Lab and starting with the API Tests Lab. By the end of this sprint, aim to have a solid foundation in web and API testing.**
+***
+* Sprint 3 (Nov 13th - ** Dec 4th **)
+> ### To Be Submitted:
+> * **Peer Eval**
+> * Schedule 3rd Status Review with Instructor on Teams (26 Oct - 28 Nov) (Quorum required)
+### To Do After/During Sprint 3:
+* **Delve into methodologies by completing the BDD Lab and starting with the TDD Lab. This sprint is more intensive as it's about understanding and implementing methodologies.**
+***
+* Sprint 4 (Nov 29th - **Dec 5th **)
+> ### To be submitted:
+> * **Peer Eval**
+> * **Schedule 4th Status Review with Instructor on Teams (29 Nov - 5 Dec) (Quorum required)**
+> * **Group Project Lead Eval**
+> * **Group Project Labs**
+### To Do **DURING** Sprint 4:
+* **Finalize the TDD Lab and select one of the Secondary Labs. Considering the complexity, it's recommended to pick either the Playwright Lab or Web Application Tests Lab. The DevOps and CI/CD lab might require an extended period or a dedicated sprint of its own but will provide valuable insight into the world of DevOps.**
+***
+## Instructions For Locations:
+### All start with Lessons then scrolling down to Group Project...
+1. Selenium
