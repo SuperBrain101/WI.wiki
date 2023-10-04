@@ -7,7 +7,7 @@
 
 ## 4.TDD Lab (Test-Driven Development): Building functionalities based on tests.
 
-## Secondary Lab. (Choose 1):
+# Secondary Lab. (Choose 1):
 
 ### Playwright Lab: Another approach to browser automation testing.
 
