@@ -3,7 +3,7 @@
 
 ## 2. BDD Lab (Behavior-Driven Development): Using tools like Behave.
 
-## 3. API Tests Lab: Testing RESTful services and endpoints. Using both Postman and the `request` python library
+## 3. REQUESTS /API Tests Lab: Testing RESTful services and endpoints. Using both Postman and the `request` python library
 
 ## 4. TDD Lab (Test-Driven Development): Building functionalities based on tests.
 
