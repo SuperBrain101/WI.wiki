@@ -1,0 +1,18 @@
+# All Labs
+## 1.Selenium Lab: Automating browser actions for web application testing.
+
+## 2.BDD Lab (Behavior-Driven Development): Using tools like Behave.
+
+## 3.API Tests Lab: Testing RESTful services and endpoints. Using both Postman and the `request` python library
+
+##4.TDD Lab (Test-Driven Development): Building functionalities based on tests.
+
+## Secondary Lab. (Choose 1):
+
+### Playwright Lab: Another approach to browser automation testing.
+
+### Performance Tests Lab: Measuring application performance and identifying bottlenecks. For Python you can use Locust
+
+### Web Application Tests Lab: Backend End-to-end (E2E) testing for web applications using Django or Flask.
+
+### DevOps and CI/CD Lab: Use Tools like GitHub Actions, Jenkins, or Travis CI
