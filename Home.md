@@ -55,10 +55,14 @@
 ***
 # Instructions For Locations:
 ### All start with Lessons then scrolling down to Group Project...
-## Lab help-
+## Sprint Work (Write What you did each sprint)
+* On right side just above SideBar(With Lab names) 
+* CLick the gray button that says pages
+* Click the blue header that says Sprint Work or vice versa to get back to home
+## Lab help
 * Project Guidance and Information
 > * Starters for Project Lab
-## Submit to BlackBoard-
+## Submit to BlackBoard
 * Deliverables
-## Specific Sprint info including due dates-
+## Specific Sprint info including due dates
 * Lessons page & Scroll down until you see the Sprint info of your choosing
