@@ -1,11 +1,11 @@
 # All Labs
-## 1.Selenium Lab: Automating browser actions for web application testing.
+## 1. Selenium Lab: Automating browser actions for web application testing.
 
-## 2.BDD Lab (Behavior-Driven Development): Using tools like Behave.
+## 2. BDD Lab (Behavior-Driven Development): Using tools like Behave.
 
-## 3.API Tests Lab: Testing RESTful services and endpoints. Using both Postman and the `request` python library
+## 3. API Tests Lab: Testing RESTful services and endpoints. Using both Postman and the `request` python library
 
-## 4.TDD Lab (Test-Driven Development): Building functionalities based on tests.
+## 4. TDD Lab (Test-Driven Development): Building functionalities based on tests.
 
 # Secondary Lab. (Choose 1):
 
