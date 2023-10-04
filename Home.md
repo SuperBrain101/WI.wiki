@@ -37,14 +37,14 @@
 ### TO Do After/During Sprint 2:
 * **Completing the Selenium Lab and starting with the API Tests Lab. By the end of this sprint, aim to have a solid foundation in web and API testing.**
 ***
-* ## Sprint 3 (Nov 13th - ** Dec 4th **)
+* ## Sprint 3 (Nov 13th - **Dec 4th**)
 > ### To Be Submitted:
 > * **Peer Eval**
 > * Schedule 3rd Status Review with Instructor on Teams (26 Oct - 28 Nov) (Quorum required)
 ### To Do After/During Sprint 3:
 * **Delve into methodologies by completing the BDD Lab and starting with the TDD Lab. This sprint is more intensive as it's about understanding and implementing methodologies.**
 ***
-* ## Sprint 4 (Nov 29th - **Dec 5th **)
+* ## Sprint 4 (Nov 29th - **Dec 5th**)
 > ### To be submitted:
 > * **Peer Eval**
 > * **Schedule 4th Status Review with Instructor on Teams (29 Nov - 5 Dec) (Quorum required)**
