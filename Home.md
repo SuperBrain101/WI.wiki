@@ -54,7 +54,7 @@
 * **Finalize the TDD Lab and select one of the Secondary Labs. Considering the complexity, it's recommended to pick either the Playwright Lab or Web Application Tests Lab. The DevOps and CI/CD lab might require an extended period or a dedicated sprint of its own but will provide valuable insight into the world of DevOps.**
 ***
 # Instructions For Locations:
-### All start with Lessons then scrolling down to Group Project...
+### All start with BlackBoard -> Software Quality Assurance -> Lessons -> then scrolling down to  Group Project...
 ## Sprint Work (Write What you did each sprint)
 * On right side just above SideBar(With Lab names) 
 * CLick the gray button that says pages
