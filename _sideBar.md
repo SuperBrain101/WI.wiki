@@ -1,11 +1,11 @@
 # All Labs
 ## 1. Selenium Lab: Automating browser actions for web application testing. 
 ***
-[--Lab Help](https://github.com/CSC-256-Group-Project-9/Group-9-Selenium-Lab/tree/basic-scripting) & 
-[Visual Example](https://group-9-webapp-ts.vercel.app/) for Selenium Lab
+### [--Lab Help](https://github.com/CSC-256-Group-Project-9/Group-9-Selenium-Lab/tree/basic-scripting) & 
+### [Visual Example](https://group-9-webapp-ts.vercel.app/) for Selenium Lab
 ***
 ***
-[Flask Help](https://www.youtube.com/watch?v=Z1RJmh_OqeA)
+### [Flask Help](https://www.youtube.com/watch?v=Z1RJmh_OqeA)
 ***
 ## 2. BDD Lab (Behavior-Driven Development): Using tools like Behave.
 
