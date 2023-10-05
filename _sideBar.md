@@ -5,7 +5,7 @@
 [Visual Example](https://group-9-webapp-ts.vercel.app/) for Selenium Lab
 ***
 ***
-[Flask Help](Documenting Your Work: Use the repository's README to provide an overview of your project, the team, and the objectives.  Create a Wiki or dedicated folders for detailed documentation.)
+[Flask Help](https://www.youtube.com/watch?v=Z1RJmh_OqeA)
 ***
 ## 2. BDD Lab (Behavior-Driven Development): Using tools like Behave.
 
